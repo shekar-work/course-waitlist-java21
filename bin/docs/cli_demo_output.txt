@@ -1,0 +1,14 @@
+CS101: capacity=2, prereqs=[CS100]
+registered a
+registered b
+registered c
+registered x
+ENROLLED - a enrolled
+ENROLLED - b enrolled
+WAITLISTED - course full; c waitlisted at position 1
+INELIGIBLE - missing prerequisites: CS100
+ALREADY_WAITLISTED - c is already waitlisted at position 1
+Snapshot[courseId=CS101, capacity=2, enrolled=[a, b], waitlist=[c]]
+DROPPED - a dropped; c promoted from waitlist
+NOT_ENROLLED - a is not enrolled or waitlisted
+Snapshot[courseId=CS101, capacity=2, enrolled=[b, c], waitlist=[]]
